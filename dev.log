@@ -1,0 +1,16 @@
+▲ Next.js 16.3.0 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.1.10:3000
+- Environments: .env.local
+✓ Ready in 718ms
+✓ Running next.config.ts took 35ms
+⚠ Slow filesystem detected. The benchmark took 451ms. If \\?\D:\lpt-wall\.next\dev is a network drive, consider moving it to a local folder.
+See more: https://nextjs.org/docs/app/guides/local-development
+
+ GET / 200 in 299ms (next.js: 163ms, application-code: 136ms)
+ HEAD / 200 in 24ms (next.js: 4ms, application-code: 20ms)
+ GET / 200 in 30ms (next.js: 3ms, application-code: 27ms)
+ GET / 200 in 26ms (next.js: 3ms, application-code: 23ms)
+ GET / 200 in 26ms (next.js: 3ms, application-code: 23ms)
+ GET / 200 in 25ms (next.js: 3ms, application-code: 23ms)
+ GET / 200 in 35ms (next.js: 5ms, application-code: 30ms)
